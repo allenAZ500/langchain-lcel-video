@@ -1,0 +1,11 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Manim & Generated Media
+media/
+audio_beats/
+*.mp4
+*.mp3
+*.wav
